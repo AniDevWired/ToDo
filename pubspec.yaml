@@ -41,6 +41,7 @@ dependencies:
   jwt_decoder: ^2.0.1
   flutter_slidable: ^5.2.0
   flutter_dotenv: ^6.0.2
+  rename_app: ^1.6.7
 
 dev_dependencies:
   flutter_test:
