@@ -1,17 +1,51 @@
-# todo
+# ToDo
 
-A new Flutter project.
+This is my first time using MongoDB and NodeJs
 
-## Getting Started
+## About Project
 
-This project is a starting point for a Flutter application.
+I have used Flutter for my frontend, my backend is delployed on render using NodeJS and I am using MongoDB as database.
 
-A few resources to get you started if this is your first Flutter project:
+It was kinda fun to make this project lol
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+# Project Structure
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+server/
+
+```
+.
+├── index.js
+├── app.js
+├── config
+│   └── db.js
+├── controller
+│   ├── user_controller.js
+│   └── todo_controller.js
+├── model
+│   ├── todo_model.js
+│   └── user_model.js
+├── routers
+│   ├── todo_route.js
+│   └── user_route.js
+└── services
+    ├── todo_services.js
+    └── user_services.js
+```
+
+lib/
+
+
+```
+.
+├── main.dart
+├── pages
+│   ├── dashboard_page.dart
+│   ├── login_page.dart
+│   └── registration_page.dart
+└── utils
+    ├── appbar.dart
+    ├── app_logo.dart
+    ├── button.dart
+    ├── colors.dart
+    └── text_field.dart
+```
