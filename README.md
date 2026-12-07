@@ -49,3 +49,6 @@ lib/
     ├── colors.dart
     └── text_field.dart
 ```
+
+# Demo
+https://github.com/user-attachments/assets/069965af-c56a-4094-965a-101660b05545
