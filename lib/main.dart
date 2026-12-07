@@ -36,7 +36,7 @@ class MyApp extends StatelessWidget {
         useMaterial3: true,
         colorScheme: .fromSeed(seedColor: primary),
       ),
-      home: JwtDecoder.isExpired(token!) ? const LoginPage() : DashboardPage(token: token!),
+      home: token == null ? LoginPage() : (JwtDecoder.isExpired(token!) ? const LoginPage() : DashboardPage(token: token!)),
     );
   }
 }
